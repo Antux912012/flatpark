@@ -23,11 +23,14 @@
       <li>Integrated Domain Studios: Galaxy Project workflow bridge, AlphaFold DB structure inspection, ICH E9 biostatistics calculators, and Natural Math/Chem studios.</li>
       <li>Qualitative Analysis &amp; Cytoscape Network Integration: Plain-text Pandoc {.qual} spans with SQLite WAL (.imladris-qual.db), SHA-256 SDV, immutable ALCOA+ audit_log, Blinded Dual-Coding, Cohen's/Fleiss' Kappa, Krippendorff's Alpha, Fisher's Exact enrichment, Thematic Saturation Curves, bidirectional Cytoscape CyREST bridge (CX2/GraphML), and native GTK4/Cairo Qualitative Graph View.</li>
       <li>11-Domain Help Hub &amp; Hardware Guard: Offline-first F1 symbol lookup with manual ETag/SHA-256 caching and adaptive GSK_RENDERER guard from Intel 4th-Gen (Haswell) to modern GPUs.</li>
-      <li>Scientific Publishing Pipeline: Export to PDF, DOCX, HTML, OpenDocument Text (.odt), OpenDocument Presentation (.odp), and RTF with cryptographic SHA-256 GxP provenance manifests.</li>
+      <li>Scientific Publishing Pipeline: Zero-dependency offline Reveal.js HTML decks, native OOXML .pptx and OLE2 .ppt binary export, PDF, DOCX, OpenDocument Text (.odt), OpenDocument Presentation (.odp), and RTF with cryptographic SHA-256 GxP provenance manifests.</li>
       <li>Model Context Protocol (MCP): Hardened built-in stdio MCP server (execution gated by IMLADRIS_MCP_ALLOW_EXEC=1, workspace-confined, read-only and JSONL audit modes).</li>
     </ul>
     <p>
-      AI Transparency, Privacy &amp; Legal Compliance: Imladris is local-first with zero telemetry, zero HTTP cookies, and local system fonts only. Run imladris --purge-user-data for deterministic GDPR Art. 17 local erasure. In-app Elrond AI features are strictly opt-in (100% offline local inference via llama.cpp/Ollama or consent-gated cloud providers). Core studio code is licensed under Apache-2.0 (bundled Papirus symbolic icons under GPL-3.0-or-later). Architected and maintained by Antonio De Gaetano with AI pair-programming assistance (Google Gemini and Anthropic Claude) used in developing and auditing source code and documentation.
+      Middle-Earth Suite: Imladris is part of the Middle-Earth Suite of scientific and productivity applications, paired with sister presentation studio Belfalas (io.github.Antux912012.Belfalas) for dedicated visual canvas, Markdown, and LaTeX Beamer slide authoring.
+    </p>
+    <p>
+      Permissions, Privacy &amp; Legal Compliance: Imladris requests home directory access (--filesystem=home) to open and save scientific project workspaces, optional read-only /etc/imladris config, and network access (--share=network) solely for opt-in cloud AI providers, Shiny live preview, and package installations. There is zero telemetry, zero HTTP cookies, and local system fonts only. Run imladris --purge-user-data for deterministic GDPR Art. 17 local erasure. Core studio code is licensed under Apache-2.0 (bundled Papirus symbolic icons under GPL-3.0-or-later). Architected and maintained by Antonio De Gaetano with AI pair-programming assistance (Google Gemini and Anthropic Claude) used in developing and auditing source code and documentation.
     </p>
     <p>
       Note: This application is independently developed and is not affiliated with or endorsed by Posit, RStudio, or Project Jupyter.
@@ -47,24 +50,24 @@
   </categories>
   <screenshots>
     <screenshot type="default">
-      <caption>Four-pane scientific workbench with Quarto editor and live console</caption>
-      <image>https://raw.githubusercontent.com/Antux912012/imladris/v0.25.0/data/screenshots/imladris-screenshot.png</image>
+      <caption>Four-pane scientific workbench with Quarto notebook, file browser, and interactive console</caption>
+      <image>https://raw.githubusercontent.com/Antux912012/imladris/main/data/screenshots/01-workbench.png</image>
     </screenshot>
     <screenshot>
-      <caption>Streamlined welcome screen with Quick Start and project templates</caption>
-      <image>https://raw.githubusercontent.com/Antux912012/imladris/v0.25.0/data/screenshots/imladris-welcome.png</image>
+      <caption>Integrated Elrond AI Assistant supporting local llama.cpp/Ollama and cloud models</caption>
+      <image>https://raw.githubusercontent.com/Antux912012/imladris/main/data/screenshots/02-elrond-ai.png</image>
     </screenshot>
     <screenshot>
-      <caption>Elrond AI Direct Editor Writing with in-place chunk refactoring</caption>
-      <image>https://raw.githubusercontent.com/Antux912012/imladris/v0.25.0/data/screenshots/imladris-ai-copilot.png</image>
+      <caption>Visual Flow and Mindmap Studio with two-way Mermaid Quarto chunk sync</caption>
+      <image>https://raw.githubusercontent.com/Antux912012/imladris/main/data/screenshots/03-mermaid-studio.png</image>
     </screenshot>
     <screenshot>
-      <caption>Workspace and editor layout preferences in Dark mode</caption>
-      <image>https://raw.githubusercontent.com/Antux912012/imladris/v0.25.0/data/screenshots/imladris-preferences-workspace.png</image>
+      <caption>Preferences dialog with Rewaita color palettes, GNOME accent colors, and Eye-Friendly theming</caption>
+      <image>https://raw.githubusercontent.com/Antux912012/imladris/main/data/screenshots/04-preferences.png</image>
     </screenshot>
     <screenshot>
-      <caption>Appearance preferences with Eye-Friendly reading theme</caption>
-      <image>https://raw.githubusercontent.com/Antux912012/imladris/v0.25.0/data/screenshots/imladris-preferences-theming.png</image>
+      <caption>Interactive onboarding tour introducing Imladris workflows and toolchains</caption>
+      <image>https://raw.githubusercontent.com/Antux912012/imladris/main/data/screenshots/05-welcome-tour.png</image>
     </screenshot>
   </screenshots>
   <launchable type="desktop-id">io.github.Antux912012.Imladris.desktop</launchable>
@@ -79,9 +82,25 @@
   </developer>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.46.3" date="2026-12-04" type="stable">
+      <description>
+        <p>Release 0.46.3: Zero-Dependency Offline Export &amp; Middle-Earth Suite:</p>
+        <ul>
+          <li>Replaced external CDN dependencies in Reveal.js HTML presentation export with an embedded, zero-CDN offline presentation engine.</li>
+          <li>Implemented native pure-C/Vala OOXML .pptx and OLE2 .ppt binary export without external CLI dependencies.</li>
+          <li>Added Middle-Earth Suite cross-reference to sister presentation studio Belfalas (io.github.Antux912012.Belfalas) in the About dialog.</li>
+          <li>Verified: All 19/19 Meson and Vala test suites passing.</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.46.2" date="2026-12-04">
       <description>
-        <p>13-16 inch compact laptop UI optimization, simplified Preferences and menus, top-bar Plugins toggle popover, and Elrond AI icon integration.</p>
+        <p>Release 0.46.2: Compact 13–16 inch Laptop UI, Simplified Preferences, Plugins Popover &amp; Elrond AI Icon:</p>
+        <ul>
+          <li>Optimized headerbar, ribbon, and dock proportions for 13–16 inch laptop displays.</li>
+          <li>Consolidated Preferences into 5 clean tabs and added a top-bar Plugins toggle popover.</li>
+          <li>Integrated custom Elrond AI vector icon across the assistant panel and preferences.</li>
+        </ul>
       </description>
     </release>
     <release version="0.46.1" date="2026-12-02">
