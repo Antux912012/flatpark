@@ -14,10 +14,13 @@ finish-args:
   - --device=dri
   # Network access for AI models, Shiny live server, and package installations
   - --share=network
-  # Workspace file access across user directories for data science notebooks & projects
+  # Workspace file access across user home and shared cache for plots/scripts
   - --filesystem=home
-  # Host execution portal for spawning host toolchains (R, Quarto, Python) via flatpak-spawn
-  - --talk-name=org.freedesktop.Flatpak
+  - --filesystem=xdg-cache/imladris:create
+  - --env=GSETTINGS_BACKEND=dconf
+  - --talk-name=ca.desrt.dconf
+  - --filesystem=xdg-run/dconf
+  - --env=WEBKIT_DISABLE_DMABUF_RENDERER=1
 modules:
   - name: imladris
     buildsystem: simple
@@ -32,12 +35,12 @@ modules:
     sources:
       # BEGIN MANAGED EXTRA-DATA
       - type: extra-data
-        filename: imladris.deb
+        filename: imladris-flatpak.tar.gz
         only-arches:
           - x86_64
-        url: https://github.com/Antux912012/imladris/releases/download/v0.18.0/imladris_0.18.0_amd64.deb
-        sha256: 81e7b4fda889a1a5ebc3706f5e5128aa8d95cd199a9876af6a95669f09d90c12
-        size: 1614932
+        url: https://github.com/Antux912012/imladris/releases/download/v0.47.0/io.github.Antux912012.Imladris-flatpak-x86_64.tar.gz
+        sha256: 99aa0e7431772fdc3a224bd57281a577305871c6fb142a028c9f85b5f911bd42
+        size: 3023057
       # END MANAGED EXTRA-DATA
       - type: file
         path: apply_extra.sh
