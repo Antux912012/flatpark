@@ -102,5 +102,5 @@ modules:
       - type: git
         url: https://github.com/Antux912012/Pymol-gtk.git
         branch: gtk4
-        tag: v0.0.3
-        commit: 86fb5aebeb624ca355a6c725ba107080a7eaf0f7
+        tag: v0.0.4
+        commit: 3f74f3564c9c33c2a53b407510f0d50477145158
