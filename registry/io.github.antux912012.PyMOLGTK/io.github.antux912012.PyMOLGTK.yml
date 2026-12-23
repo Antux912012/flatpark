@@ -102,4 +102,4 @@ modules:
       - type: git
         url: https://github.com/Antux912012/Pymol-gtk.git
         branch: gtk4
-        commit: 1993d4516a03a5da7d4f3db7a08c7770ea841acd
+        commit: 05bd1376656023445e78fb7c9953ed9c904813b1
