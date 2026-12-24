@@ -78,6 +78,36 @@
   </developer>
   <content_rating type="oars-1.1"/>
   <releases>
+    <release version="0.49.4" date="2026-12-24" type="stable">
+      <description>
+        <p>GNOME 51 / Python 3.14 runtime migration and version harmonization.</p>
+      </description>
+    </release>
+    <release version="0.49.3" date="2026-12-24" type="stable">
+      <description>
+        <p>Security, stability, native scientific PDF publishing, and UX consistency release.</p>
+        <ul>
+          <li>Switched default AI provider off the removed Sulimo stub to OpenAI-compatible APIs and removed priority-1 Sulimo startup probe</li>
+          <li>Secured ai_config.json writes atomically with 0600 permissions (GLib.FileCreateFlags.PRIVATE) and fixed GDPR --purge-user-data keyring schemas (GalaxyApiKey, WebSyncSession)</li>
+          <li>Parallelized HarnessAndServerDetector local server probes with 1 MiB cap and hardened CyRestClient (IPv6, JSON guards, WeakRef timer, async file writes)</li>
+          <li>Fixed keyboard shortcut collisions (toggle_comment to Ctrl+/, insert_video to Ctrl+Alt+V, mermaid_studio to Ctrl+Shift+D) and stopped discarding hidden PTY terminal output</li>
+          <li>Upgraded native PDF exporter with YAML frontmatter stripping, BibTeX citation/References resolution, Unicode math, formatted tables, and Mermaid flow diagrams</li>
+          <li>Fixed cross-device ExportService moves, Quarto temp _files/ cleanup, deterministic .bib provenance hashing, inline YAML comments, and UI/CSS spacing consistency</li>
+        </ul>
+      </description>
+    </release>
+    <release version="0.49.2" date="2026-12-23" type="stable">
+      <description>
+        <p>Lightweight AI architecture, Snap/Flatpak startup fixes, and Cytoscape CyREST expansion.</p>
+        <ul>
+          <li>Removed bundled in-process Sulimo C/Vulkan engine to reduce binary size and build time</li>
+          <li>Added automatic detection of installed AI CLI harnesses and local OpenAI-compatible servers (LM Studio, llama.cpp, Ollama, Unsloth/vLLM/Strata, Jan)</li>
+          <li>Fixed Snap duplicate core library staging and added WebKitGTK strict-confinement DMA-BUF guard</li>
+          <li>Added org.freedesktop.secrets talk-name in Flatpak manifests</li>
+          <li>Expanded Cytoscape CyREST bridge with fit_content, list/delete networks, pull CX2, and node selection sync</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.49.1" date="2026-12-18" type="stable">
       <description>
         <p>Release 0.49.1: Security Hardening &amp; Reliability Update:</p>
